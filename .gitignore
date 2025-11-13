@@ -21,3 +21,7 @@ plots-graph/
 results/
 results2/
 train_nodes/
+graph_data/
+node_labels/
+results-cuts/
+graph_partition_metis
