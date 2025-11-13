@@ -1,0 +1,23 @@
+# Ignore compiled binaries or build artifacts
+*.o
+*.out
+
+# Ignore temporary files / logs
+*.log
+*.csv
+*.xlsx
+nohup.out
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore directories for generated results or plots
+cut-edges/
+cached_nodes/
+data/
+plots/
+plots-graph/
+results/
+results2/
+train_nodes/
